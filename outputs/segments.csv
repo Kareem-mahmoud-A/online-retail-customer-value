@@ -1,0 +1,5 @@
+segment,customers,revenue,median_revenue,median_recency_days,revenue_share
+"Loyal, buying recently",1517,6570799.181,1843.0,15.0,0.7373469211358412
+Occasional,1527,1029539.551,470.76,93.0,0.11553051572668759
+Big but gone quiet,235,877351.131,2515.84,81.0,0.09845258352568395
+One-off buyer,1059,433718.041,327.97,115.0,0.04866997961178728
