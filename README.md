@@ -4,6 +4,10 @@ A UK online gift retailer's invoices for one year, used to answer a question eve
 account manager has to answer before spending money: **how concentrated is the
 revenue, and which accounts are worth protecting?**
 
+![Revenue concentration: the top 10% of customers hold 61% of it.](outputs/pareto.png)
+
+*Where the revenue sits: the pareto curve from the analysis.*
+
 ## The short answer
 
 The revenue is very concentrated, and a meaningful block of it has gone quiet.
